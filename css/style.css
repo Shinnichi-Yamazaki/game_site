@@ -1,0 +1,243 @@
+@charset "utf-8";
+
+body {
+
+  font-family: "WDXL Lubrifont JP N", sans-serif;
+}
+
+
+header {
+  background-color: #0bd;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .logo {
+    display: block;
+
+    img {
+      display: block;
+      height: 60px;
+      width: 60px;
+      border-radius: 8px;
+    }
+  }
+
+  nav {
+    ul {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+
+      a {
+        font-size: 14px;
+        font-weight: 400px;
+      }
+    }
+  }
+}
+
+footer {
+  background-color: #0bd;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .logo {
+    display: block;
+
+    img {
+      display: block;
+      height: 60px;
+      width: 60px;
+      border-radius: 8px;
+    }
+  }
+}
+
+.template {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+
+  .template_box {
+    background-color: black;
+  }
+  h3{
+    font-size: 32px;
+  }
+}
+
+.hero {
+  height: 640px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url(../img/hero.png);
+  background-size: cover;
+
+  h2 {
+    color: white;
+    font-size: 64px;
+    font-weight: 700;
+  }
+}
+
+.shop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h3 {
+    font-size: 32px;
+  }
+
+  div+ul {
+    margin-top: 50px;
+  }
+
+  .gallery {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+
+    .game_card {
+      border: solid black 2px;
+      width: 200px;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+
+      h4 {
+        font-size: 24px;
+        font-weight: 400;
+      }
+
+      img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+      }
+
+      p {
+        font-size: 18px;
+      }
+    }
+
+    .detail {
+      font-size: 24px;
+      justify-content: center;
+    }
+    .detail:hover{
+      background-color: lightgrey;
+    }
+  }
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 600px;
+  justify-content: space-evenly;
+  h3 {
+    font-size: 32px;
+  }
+  .contact_link{
+    background-color: rgb(0, 209, 0);
+    padding: 20px;
+    font-size: 50px;
+    border-radius: 10px;
+  }
+  .contact_link:hover{
+      box-shadow: 4px 4px 4px 4px green inset;
+  }
+}
+
+.about{
+
+  height: 300px;
+  .layout{
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    p{
+      font-size: 20px;
+      line-height: 1.8rem;
+    }
+    .about_hidd{
+      border: 1px solid black;
+    }
+  }
+}
+
+.form_box{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.form-item{
+  display: grid;
+  gap:10px;
+  label{
+    font-size: 14px;
+  }
+  + .form-item{
+    margin-top: 30px;
+  }
+  input,textarea{
+    border: 1px solid #aaa;
+    padding: 0.8em 0.5em;
+    border-radius: 8px;
+    &::placeholder{
+      color:#aaa;
+    }
+  }
+  textarea{
+    resize: none;
+  }
+  button{
+    font-size: 16px;
+    display: inline-block;
+    color: #fff;
+    background-color: rgb(0, 209, 0);
+    border: none;
+    padding: 1em 2em;
+    border-radius: 8px;
+    &:hover{
+      box-shadow: 4px 4px 4px 4px green inset;
+    }
+  }
+}
+
+.game_gallery{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  .game_card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 1000px;
+    border: 2px solid black;
+    h4{
+      font-size: 48px;
+    }
+    img{
+      width: 300px;
+      height: 300px;
+    }
+  }
+}

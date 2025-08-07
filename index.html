@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ホーム</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><!--フォント読み込み-->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=WDXL+Lubrifont+JP+N&display=swap"
+    rel="stylesheet">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header><!--ヘッダー-->
+    <h1>
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="ロゴ">
+      </a>
+    </h1>
+    <nav>
+      <ul>
+        <li><a href="index.html#aboutus">当社について</a></li>
+        <li><a href="index.html#shop">製品一覧</a></li>
+        <li><a href="index.html#contact">バグ報告</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <!-- ヒーローセクション -->
+    <section class="hero" id="hero">
+      <h2>さぁ行こう、冒険の世界へ</h2>
+    </section>
+
+    <!--当社について-->
+    <section class="about" id="aboutus">
+      <div class="template">
+        <h3>当社について</h3>
+        <div class="template_box" style="height: 1px; width: 100px;"></div>
+        <div class="template_box" style="height: 1px; width: 80px;"></div>
+        <div class="template_box" style="height: 1px; width: 50px;"></div>
+      </div>
+      <div class="layout">
+        <p id="about_content">当社は2015年に日本を中心に立ち上げられたインディーズゲーム開発チームです。<br><strong>"ゲームで世界を広げる"</strong>という目標の元、日々ゲーム開発に勤しんでいます。<br>チームに参加したい方、いつでも歓迎です。以下のメールアドレスへご連絡ください。<br>メールアドレス:example@mail.com</p>
+        <button class="about_hidd" id="about_hidden">閉じる</button>
+      </div>
+    </section>
+    <!-- 製品一覧 -->
+    <section class="shop" id="shop">
+      <div class="template">
+        <h3>製品一覧</h3>
+        <div class="template_box" style="height: 1px; width: 100px;"></div>
+        <div class="template_box" style="height: 1px; width: 80px;"></div>
+        <div class="template_box" style="height: 1px; width: 50px;"></div>
+      </div>
+      <ul class="gallery" id="gallery">
+
+        <li>
+          <div class="game_card detail">
+            <a href="game_list.html">詳しく見る</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- バグ報告 -->
+    <section class="contact" id="contact">
+      <div class="template">
+        <h3>バグ報告</h3>
+        <div class="template_box" style="height: 1px; width: 100px;"></div>
+        <div class="template_box" style="height: 1px; width: 80px;"></div>
+        <div class="template_box" style="height: 1px; width: 50px;"></div>
+      </div>
+      <p>バグ報告は常時受け付けています。<br>以下のフォームからお問い合わせください。</p>
+      <div class="contact_link">
+        <a href="contact.html" >バグ報告フォームへ</a>
+      </div>
+    </section>
+  </main>
+
+  <!--フッター-->
+  <footer>
+    <h1>
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="ロゴ">
+      </a>
+    </h1>
+    <nav>
+      <ul>
+        <li><a href="index.html#aboutus">当社について</a></li>
+        <li><a href="index.html#shop">製品一覧</a></li>
+        <li><a href="index.html#contact">バグ報告</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+
+</html>
